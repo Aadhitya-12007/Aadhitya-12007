@@ -11,7 +11,7 @@
 
 I am a passionate Electronics & Communication Engineer specializing in bare-metal programming, hardware-software co-design, and hardware security. I thrive on building deterministic, real-time systems and bridging them with modern IoT frameworks. 
 
-* Currently pursuing an M.Sc. in **Embedded Electronic System Design** at **Chalmers University of Technology**, Gothenburg, Sweden *(Autumn 2026 - Spring 2028)* as an **IPOET Scholar**.
+* Currently pursuing an M.Sc. in **Embedded Electronic System Design** at **Chalmers University of Technology**, Gothenburg, Sweden *(Autumn 2026 - Spring 2028)* as an IPOET Scholar.
 * Finished my Undergraduate degree in Electronics and Communication Engineering at Anna University, Chennai, India (CGPA: 9.29/10).
 * 🔬 **Research Focus:** Hardware security, specifically side-channel analysis and hardware Trojan detection in cryptographic algorithms (AES-256, DES, ASCON).
 * ⚙️ **Current Obsession:** Writing deterministic bare-metal C firmware, RTOS implementation, and designing low-power IoT architectures.
